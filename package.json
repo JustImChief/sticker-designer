@@ -1,0 +1,23 @@
+{
+  "name": "sticker-designer",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/JustImChief/sticker-designer#readme",
+  "bugs": {
+    "url": "https://github.com/JustImChief/sticker-designer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JustImChief/sticker-designer.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
